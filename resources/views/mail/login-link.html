@@ -1,0 +1,11 @@
+{% extends "laravel::mail.message" %}
+{% import "laravel::mail.components" as mail %}
+
+{% block content %}
+    <h1>Log in to {{ app_name }}</h1>
+    <p>Click the button below to log in. The link expires in 15 minutes.</p>
+
+    {{ mail.button("Log in", url) }}
+
+    <p>If you didn't ask for this email, you can ignore it.</p>
+{% endblock %}
